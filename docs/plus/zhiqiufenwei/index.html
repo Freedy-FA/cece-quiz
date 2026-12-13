@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>if((localStorage.getItem("cece_plus_code")||"")!=="cece599"){location.replace("../");}</script>
+<title>完整版 · 🎯 直球型 vs 氛围型 · 测测他是直球还是氛围</title>
+<meta name="description" content="24道题，双轴判定：他是直球型还是氛围型。仅供娱乐。">
+<style>
+:root{--zhi:#f97316;--zhi-d:#c2410c;--fen:#818cf8;--fen-d:#4f46e5;--ink:#221a12;--card:rgba(255,251,240,.96);--bg:#171310}
+*{box-sizing:border-box}
+body{margin:0;font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;background:var(--bg);color:var(--ink)}
+.wrap{max-width:640px;margin:0 auto;padding:18px 16px 60px}
+.eyebrow{letter-spacing:.25em;font-size:12px;color:#fbbf24;text-align:center;margin:26px 0 6px}
+h1{text-align:center;font-size:30px;line-height:1.25;margin:6px 0;color:#fff7ed}
+h1 .vs{color:#fbbf24}
+.subtitle{text-align:center;color:#d6d3d1;font-size:14.5px;line-height:1.7;margin:8px 4px 0}
+.tags{display:flex;gap:10px;justify-content:center;margin:16px 0 4px;flex-wrap:wrap}
+.tag{padding:6px 14px;border-radius:999px;font-size:13px;font-weight:700}
+.tag.zhi{background:var(--zhi);color:#fff}
+.tag.fen{background:var(--fen);color:#fff}
+.tally{display:flex;gap:10px;margin:18px 0 6px}
+.tally .box{flex:1;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);border-radius:12px;padding:10px 12px;color:#e7e5e4;font-size:13px;line-height:1.8}
+.tally b{color:#fff}
+.tally .z{color:#fdba74}.tally .f{color:#c7d2fe}
+.progress{height:8px;background:rgba(255,255,255,.12);border-radius:99px;overflow:hidden;margin:14px 0 18px}
+.progress i{display:block;height:100%;background:linear-gradient(90deg,var(--zhi),var(--fen));width:0;transition:width .3s}
+.card{background:var(--card);border-radius:18px;padding:22px 20px;box-shadow:0 12px 40px rgba(0,0,0,.35)}
+.qno{font-size:12.5px;letter-spacing:.15em;color:#a16207;font-weight:700}
+.qno .axis{color:#6d28d9}
+.qstem{font-size:19px;line-height:1.6;font-weight:700;margin:10px 0 16px}
+.opt{display:block;width:100%;text-align:left;background:#fff;border:2px solid #e7e5e4;border-radius:14px;padding:13px 15px;font-size:15.5px;line-height:1.55;margin-bottom:10px;cursor:pointer;color:var(--ink)}
+.opt:hover{border-color:var(--fen)}
+.opt.sel-zhi{border-color:var(--zhi);background:#fff7ed}
+.opt.sel-fen{border-color:var(--fen);background:#eef2ff}
+.opt .k{display:inline-block;min-width:22px;font-weight:800}
+.nav{display:flex;justify-content:space-between;margin-top:6px}
+.btn{border:0;border-radius:999px;padding:11px 22px;font-size:15px;font-weight:700;cursor:pointer}
+.btn.ghost{background:transparent;color:#d6d3d1;border:1px solid rgba(255,255,255,.3)}
+.btn.go{background:linear-gradient(90deg,var(--zhi),var(--fen));color:#fff}
+.result h2{font-size:26px;margin:4px 0 2px}
+.result .tagline{font-size:16px;color:#9a3412;font-weight:700;margin:6px 0 12px}
+.result p{font-size:15.5px;line-height:1.85;margin:10px 0}
+.result h3{font-size:16px;margin:18px 0 4px}
+.result .pill{display:inline-block;background:#fef3c7;border-radius:999px;padding:4px 12px;font-size:13px;font-weight:700;margin:8px 0 2px}
+.others{margin-top:22px;border-top:1px dashed #d6d3d1;padding-top:14px}
+.others .o{font-size:14.5px;line-height:1.7;margin:8px 0;color:#44403c}
+.others .o b{color:var(--ink)}
+.foot{text-align:center;color:#a8a29e;font-size:12.5px;line-height:1.7;margin-top:26px}
+.hidden{display:none!important}
+</style>
+</head>
+<body>
+<a href="../" style="position:fixed;top:10px;right:10px;z-index:60;background:rgba(16,21,26,.8);color:#fff;font-size:12.5px;font-weight:700;padding:7px 13px;border-radius:999px;text-decoration:none;border:1px solid rgba(255,255,255,.25)">✨ 完整版 · 返回合集</a>
+<div class="wrap">
+  <p class="eyebrow">STRAIGHT vs VIBE</p>
+  <h1>🎯 直球型 <span class="vs">vs</span> 氛围型</h1>
+  <p class="subtitle">24 道题，双轴判定：前 12 题测他「外在表现」，后 12 题测他「内在决策」。<br>有话直说、结论先行，还是先读空气、照顾所有人感受？把你对象代入想想。</p>
+  <div class="tags"><span class="tag zhi">🎯 直球型</span><span class="tag fen">🌤️ 氛围型</span></div>
+  <div class="tally">
+    <div class="box">外在表现（Q1–12）<br><b>直 <span class="z" id="tOuterZhi">0</span></b> · <b>氛 <span class="f" id="tOuterFen">0</span></b></div>
+    <div class="box">内在决策（Q13–24）<br><b>直 <span class="z" id="tInnerZhi">0</span></b> · <b>氛 <span class="f" id="tInnerFen">0</span></b></div>
+  </div>
+  <div class="progress"><i id="prog"></i></div>
+  <div class="card" id="qcard"></div>
+  <div class="card result hidden" id="rcard"></div>
+  <p class="foot">测测就知道 · 仅供娱乐，不构成心理评估<br>完整版 24 题 · 双轴判定 · 每档详细解读 + 相处说明书</p>
+</div>
+<script>
+var QUESTIONS = [{"n": 1, "stem": "你穿了件新衣服问他好看吗，他会？", "options": [{"letter": "A", "label": "先绕一圈看看，说「这个颜色挺衬你」", "side": "fen"}, {"letter": "B", "label": "「好看」两个字，干脆利落", "side": "zhi"}, {"letter": "C", "label": "掏手机给你看他刚刷到的同款测评", "side": "zhi"}, {"letter": "D", "label": "注意到你耳环也换了，夸你今天会搭", "side": "fen"}]}, {"n": 2, "stem": "朋友聚会冷场了，他一般是？", "options": [{"letter": "A", "label": "主动抛个新话题把场子热起来", "side": "fen"}, {"letter": "B", "label": "有人问他才说话，不抢风头", "side": "fen"}, {"letter": "C", "label": "直接起身张罗点菜、倒水、换歌", "side": "zhi"}, {"letter": "D", "label": "该吃吃该喝喝，冷场跟他没关系", "side": "zhi"}]}, {"n": 3, "stem": "出去玩订餐厅，他最可能选？", "options": [{"letter": "A", "label": "他直接拍板那家评分最高的，省时间", "side": "zhi"}, {"letter": "B", "label": "先问一圈大家忌口，再慢慢挑", "side": "fen"}, {"letter": "C", "label": "选个环境安静、大家坐着舒服的", "side": "fen"}, {"letter": "D", "label": "选他一直想试的那家，新奇优先", "side": "zhi"}]}, {"n": 4, "stem": "他在群里说话是什么风格？", "options": [{"letter": "A", "label": "有事说事，发完就潜水", "side": "zhi"}, {"letter": "B", "label": "经常发表情包，气氛担当", "side": "fen"}, {"letter": "C", "label": "别人吵起来了他出来打圆场", "side": "fen"}, {"letter": "D", "label": "想到什么发什么，不太管别人接不接", "side": "zhi"}]}, {"n": 5, "stem": "你跟他吐槽同事，他的第一反应是？", "options": [{"letter": "A", "label": "先站你这边骂两句，出气再说", "side": "fen"}, {"letter": "B", "label": "问清来龙去脉，帮你分析谁的问题", "side": "zhi"}, {"letter": "C", "label": "直接给你出主意：明天你就这么回他", "side": "zhi"}, {"letter": "D", "label": "默默听完，最后说「你已经很不容易了」", "side": "fen"}]}, {"n": 6, "stem": "给朋友选生日礼物，他会？", "options": [{"letter": "A", "label": "直接问对方最近缺什么，买最实用的", "side": "zhi"}, {"letter": "B", "label": "挑个包装好看的，送出去有面子又开心", "side": "fen"}, {"letter": "C", "label": "提前一个月就开始留意对方提过什么", "side": "fen"}, {"letter": "D", "label": "买最新款的电子产品，酷就完了", "side": "zhi"}]}, {"n": 7, "stem": "排队时有人插队到他前面，他会？", "options": [{"letter": "A", "label": "直接开口：「哥们，后面排队」", "side": "zhi"}, {"letter": "B", "label": "算了，多一事不如少一事", "side": "fen"}, {"letter": "C", "label": "看看周围人的反应，大家都不说他也不说", "side": "fen"}, {"letter": "D", "label": "拍拍对方肩膀，指指队尾，话不多但意思明确", "side": "zhi"}]}, {"n": 8, "stem": "他拍照发朋友圈的风格是？", "options": [{"letter": "A", "label": "原图直出，配文一句话", "side": "zhi"}, {"letter": "B", "label": "修图半小时，配文还要押韵", "side": "fen"}, {"letter": "C", "label": "很少发，觉得没必要经营这个", "side": "zhi"}, {"letter": "D", "label": "发之前会想想谁会看到、会不会不合适", "side": "fen"}]}, {"n": 9, "stem": "周末只能选一个活动，他选？", "options": [{"letter": "A", "label": "直接定：去爬山，中午农家乐，他都安排好了", "side": "zhi"}, {"letter": "B", "label": "看你想干嘛，你开心就行", "side": "fen"}, {"letter": "C", "label": "选个大家都没试过的新展览/新店", "side": "zhi"}, {"letter": "D", "label": "在家躺着，谁也别想把他弄出门——除非你想出去", "side": "fen"}]}, {"n": 10, "stem": "服务员上错菜了，他会？", "options": [{"letter": "A", "label": "立刻招手换掉，错了就是错了", "side": "zhi"}, {"letter": "B", "label": "先看看能不能将就，别为难人家", "side": "fen"}, {"letter": "C", "label": "语气客气但坚定地请对方核对小票", "side": "zhi"}, {"letter": "D", "label": "先问同桌的人介不介意，再决定换不换", "side": "fen"}]}, {"n": 11, "stem": "他跟人聊天时更像？", "options": [{"letter": "A", "label": "提问机：一直问你问题，让你多说", "side": "fen"}, {"letter": "B", "label": "直球手：有观点就抛，不怕冷场", "side": "zhi"}, {"letter": "C", "label": "捧场王：你说什么他都接得住", "side": "fen"}, {"letter": "D", "label": "结论帝：三句话帮你总结完", "side": "zhi"}]}, {"n": 12, "stem": "你心情不好但没说出口，他通常？", "options": [{"letter": "A", "label": "很快就察觉，变着法逗你或者陪你待着", "side": "fen"}, {"letter": "B", "label": "直接问：「你今天怎么了？」", "side": "zhi"}, {"letter": "C", "label": "等你主动说，他不猜也不问", "side": "zhi"}, {"letter": "D", "label": "先默默把你喜欢吃的买回来，再慢慢等你开口", "side": "fen"}]}, {"n": 13, "stem": "你们意见不一样时，他心里先想的是？", "options": [{"letter": "A", "label": "先把道理捋清楚，对事不对人", "side": "zhi"}, {"letter": "B", "label": "先想想你为什么这么坚持，背后是不是有情绪", "side": "fen"}, {"letter": "C", "label": "赢不赢不重要，别因为这事伤了和气", "side": "fen"}, {"letter": "D", "label": "我的判断没错，得想办法让你听明白", "side": "zhi"}]}, {"n": 14, "stem": "吵架吵到一半，他最可能？", "options": [{"letter": "A", "label": "暂停一下，说「我们先冷静，别说伤人的话」", "side": "fen"}, {"letter": "B", "label": "一口气把问题说完，今天必须解决", "side": "zhi"}, {"letter": "C", "label": "先服个软，哪怕觉得自己没错", "side": "fen"}, {"letter": "D", "label": "沉默走开，但心里已经把复盘做完了", "side": "zhi"}]}, {"n": 15, "stem": "要他选一种道歉方式，他选？", "options": [{"letter": "A", "label": "当面说清楚：哪错了、以后怎么改", "side": "zhi"}, {"letter": "B", "label": "买好你最爱吃的，边吃边把话说开", "side": "fen"}, {"letter": "C", "label": "写一长段小作文，把心里话全倒出来", "side": "fen"}, {"letter": "D", "label": "直接用行动补：把那件事重新做好给你看", "side": "zhi"}]}, {"n": 16, "stem": "做重要决定（换工作、搬家）时，他是？", "options": [{"letter": "A", "label": "列利弊清单，算清楚就拍板", "side": "zhi"}, {"letter": "B", "label": "先问问身边重要的人怎么想", "side": "fen"}, {"letter": "C", "label": "跟着感觉走，感觉对了就行，细节再说", "side": "zhi"}, {"letter": "D", "label": "拖很久，因为要考虑到每个人的感受", "side": "fen"}]}, {"n": 17, "stem": "被领导/老师当众批评了，他心里？", "options": [{"letter": "A", "label": "先想批评得对不对，对就改，不对下次找机会说清", "side": "zhi"}, {"letter": "B", "label": "先难受半天，反复回想那个场面", "side": "fen"}, {"letter": "C", "label": "当场就想怼回去，硬忍住了", "side": "zhi"}, {"letter": "D", "label": "怕同事觉得他不行，赶紧想办法把场子找回来", "side": "fen"}]}, {"n": 18, "stem": "选聊天开场白，他更像哪种？", "options": [{"letter": "A", "label": "「在吗？问你个事」直奔主题", "side": "zhi"}, {"letter": "B", "label": "先发个表情包探探对方状态", "side": "fen"}, {"letter": "C", "label": "「最近怎么样」先寒暄两句再说正事", "side": "fen"}, {"letter": "D", "label": "直接甩个链接/截图，正事都在里面了", "side": "zhi"}]}, {"n": 19, "stem": "朋友向他借钱，他心里怎么盘算？", "options": [{"letter": "A", "label": "能帮就帮，但数目和期限要说清楚", "side": "zhi"}, {"letter": "B", "label": "先想对方是不是真遇到难处了", "side": "fen"}, {"letter": "C", "label": "怕拒绝伤感情，纠结半天还是借了", "side": "fen"}, {"letter": "D", "label": "原则问题：借急不借穷，心里早有标准", "side": "zhi"}]}, {"n": 20, "stem": "你说了一句无心的话，他有点受伤，他会？", "options": [{"letter": "A", "label": "当场就说出来，不让误会过夜", "side": "zhi"}, {"letter": "B", "label": "先自己消化，怕说出来显得小气", "side": "fen"}, {"letter": "C", "label": "找个轻松的时机开玩笑似的提一句", "side": "fen"}, {"letter": "D", "label": "记在心里，下次用行动让你自己体会", "side": "zhi"}]}, {"n": 21, "stem": "团队合作时他最在意？", "options": [{"letter": "A", "label": "效率和结果，分工明确各干各的", "side": "zhi"}, {"letter": "B", "label": "别有人掉队，大家节奏一致最重要", "side": "fen"}, {"letter": "C", "label": "有不同意见当场摊开说，别憋着", "side": "zhi"}, {"letter": "D", "label": "气氛别僵，宁可慢一点也别闹不愉快", "side": "fen"}]}, {"n": 22, "stem": "让他选一种旅行方式，他选？", "options": [{"letter": "A", "label": "攻略做到小时，出错率最低", "side": "zhi"}, {"letter": "B", "label": "大方向定了就行，剩下的看大家心情", "side": "fen"}, {"letter": "C", "label": "不做攻略，走到哪算哪，惊喜优先", "side": "zhi"}, {"letter": "D", "label": "先把同行每个人的必去清单都收集好", "side": "fen"}]}, {"n": 23, "stem": "他对「面子」这件事的态度是？", "options": [{"letter": "A", "label": "面子不重要，事情办成最重要", "side": "zhi"}, {"letter": "B", "label": "人前会顾及，尽量不让任何人下不来台", "side": "fen"}, {"letter": "C", "label": "自己的面子可以丢，别人的场要捧住", "side": "fen"}, {"letter": "D", "label": "该争的场合寸步不让，这是原则", "side": "zhi"}]}, {"n": 24, "stem": "如果只能用一句话形容他做决定的方式，他会选？", "options": [{"letter": "A", "label": "「想清楚了就干，错了再改」", "side": "zhi"}, {"letter": "B", "label": "「先看看大家什么想法，再定也不迟」", "side": "fen"}, {"letter": "C", "label": "「我心里有数，只是不爱说出来」", "side": "zhi"}, {"letter": "D", "label": "「让所有人都舒服的方案，才是好方案」", "side": "fen"}]}];
+var LABELS = {"zhizhi": {"name": "直球本球", "emoji": "🎯", "tagline": "有话不绕弯，结论永远先行。", "detail": "他就是行走的直球：开心写脸上，不开心也写脸上，跟他相处不用猜——累的是他藏不住，省心的是你也不用藏。问他新衣服好不好看，他说好看就是真好看；群里有事说事，发完就潜水；做决定列清单算清楚就拍板，从不拖泥带水。他的世界没有潜台词，喜欢就是喜欢，不喜欢也不会装。", "guide": "相处说明书：别跟他玩暗示，有话直说最省事；他藏不住情绪，吵架别冷战，当场说开反而好；他的直不是针对你，是出厂设置，别往心里去；想让他改主意，摆道理比撒娇管用。", "best": "最配：氛围组长——一个敢说，一个会听；他负责直来直去，对方负责把场面收拾得体体面面。"}, "fenfen": {"name": "氛围组长", "emoji": "🌤️", "tagline": "全场情绪他买单。", "detail": "开口前先读三遍空气，谁尴尬了他先救场；聚会冷场他抛话题，群里吵架他打圆场，朋友过生日他提前一个月留意对方提过什么。坏处是自己的需求永远排最后一个，累了也只会说「没事」，把所有人都照顾好了，唯独忘了自己。", "guide": "相处说明书：主动问他想要什么，别等他开口——他永远把自己排最后；他说「没事」的时候多半有事，多问一句；别让他一直当情绪兜底，偶尔也当一次他的救场；他的好要记在心里，更要说出口。", "best": "最配：直球本球——一个敢说，一个会听；你负责把话说出口，他负责让每句话都落得舒服。"}, "zhifen": {"name": "刀子嘴豆腐心", "emoji": "🍬", "tagline": "嘴上直来直去，心里比谁都细。", "detail": "吐槽你熬夜，转头把热水放你手边；说「随便吃啥」，其实早查好了你爱吃的那家；吵架能一口气把问题说完，心里想的却是别因为这事伤了和气。他的嘴是直球的嘴，心是氛围的心——嘴上从不饶人，行动上从不缺席。", "guide": "相处说明书：听他的行动，别听他的嘴；他嘴硬的时候别较真，看他做了什么；夸他一句他能开心半天，但嘴上绝不会承认；他刀子嘴发作时，回一句「知道啦」比顶回去管用一百倍。", "best": "最配：笑面定海针——两个都是外冷内热的混合型，一个嘴硬心软，一个笑里有数，谁也别说谁。"}, "fenzhi": {"name": "笑面定海针", "emoji": "⚓", "tagline": "看着最好商量，心里最有数。", "detail": "什么都「行啊可以」，但真拿了主意，九头牛拉不回；温柔是他的外壳，倔是他的芯。表面上先问大家的想法、顾及所有人的面子，心里早有一杆秤：想清楚了就干，错了再改；「我心里有数，只是不爱说出来」。最好商量的人，也最不好改主意。", "guide": "相处说明书：别把他的「行啊」当没主意——他让步是给你面子，不是没底线；大事上尊重他的决定，他认定的事很难改；想说服他，先拿出道理，再给他台阶；他的温柔要珍惜，他的倔更要尊重。", "best": "最配：刀子嘴豆腐心——两个都是外冷内热的混合型，一个笑里有数，一个嘴硬心软，谁也别说谁。"}};
+var answers = {}; // qn -> side "zhi"|"fen"
+var idx = 0;
+function axisOf(n){ return n <= 12 ? "outer" : "inner"; }
+function $ (id){ return document.getElementById(id); }
+function tally(){
+  var o={zhi:0,fen:0}, i={zhi:0,fen:0};
+  for (var k in answers){ var s=answers[k];
+    if (+k <= 12) o[s]++; else i[s]++; }
+  $("tOuterZhi").textContent=o.zhi; $("tOuterFen").textContent=o.fen;
+  $("tInnerZhi").textContent=i.zhi; $("tInnerFen").textContent=i.fen;
+  $("prog").style.width = Math.round(Object.keys(answers).length/24*100) + "%";
+}
+function render(){
+  var q = QUESTIONS[idx];
+  var axis = axisOf(q.n) === "outer" ? "外在表现" : "内在决策";
+  var html = '<div class="qno">Q' + q.n + ' / 24 · <span class="axis">' + axis + '</span></div>'
+    + '<div class="qstem">' + q.stem + '</div>';
+  q.options.forEach(function(o){
+    var sel = answers[q.n] === o.side ? (o.side === "zhi" ? " sel-zhi" : " sel-fen") : "";
+    html += '<button class="opt' + sel + '" onclick="choose(' + q.n + ',&#39;' + o.side + '&#39;)">'
+      + '<span class="k">' + o.letter + '.</span> ' + o.label + '</button>';
+  });
+  html += '<div class="nav">'
+    + (idx > 0 ? '<button class="btn ghost" onclick="idx--;render()">← 上一题</button>' : '<span></span>')
+    + (answers[q.n] ? '<button class="btn go" onclick="next()">下一题 →</button>' : '')
+    + '</div>';
+  $("qcard").innerHTML = html;
+  tally();
+}
+function choose(n, side){ answers[n] = side; render();
+  if (idx < QUESTIONS.length - 1){ idx++; render(); } else { finish(); } }
+function next(){ if (idx < QUESTIONS.length - 1){ idx++; render(); } else { finish(); } }
+function axisDir(from, to, closer){
+  var z=0, f=0;
+  for (var n=from; n<=to; n++){ if (answers[n]==="zhi") z++; else if (answers[n]==="fen") f++; }
+  if (z > f) return "zhi";
+  if (f > z) return "fen";
+  return answers[closer]; // 6:6 平局看收官题
+}
+function finish(){
+  var outer = axisDir(1, 12, 12), inner = axisDir(13, 24, 24);
+  var key = (outer === "zhi" ? "zhi" : "fen") + (inner === "zhi" ? "zhi" : "fen");
+  var L = LABELS[key];
+  var others = Object.keys(LABELS).filter(function(k){ return k !== key; })
+    .map(function(k){ var o = LABELS[k];
+      return '<div class="o">' + o.emoji + ' <b>《' + o.name + '》</b>：' + o.tagline + '</div>'; }).join("");
+  $("rcard").innerHTML =
+    '<div class="qno">你的结果</div>'
+    + '<h2>' + L.emoji + ' 《' + L.name + '》</h2>'
+    + '<div class="tagline">' + L.tagline + '</div>'
+    + '<div class="pill">外在：' + (outer === "zhi" ? "直球" : "氛围") + ' · 内在：' + (inner === "zhi" ? "直球" : "氛围") + '</div>'
+    + '<h3>详细解读</h3><p>' + L.detail + '</p>'
+    + '<h3>相处说明书</h3><p>' + L.guide + '</p>'
+    + '<h3>最配的类型</h3><p>' + L.best + '</p>'
+    + '<div class="others"><h3>其他三种标签</h3>' + others + '</div>'
+    + '<div class="nav" style="margin-top:18px"><button class="btn go" onclick="restart()">重新测一次</button></div>';
+  $("qcard").classList.add("hidden");
+  $("rcard").classList.remove("hidden");
+  window.scrollTo({top: 0, behavior: "smooth"});
+}
+function restart(){ answers={}; idx=0;
+  $("rcard").classList.add("hidden"); $("qcard").classList.remove("hidden"); render(); }
+render();
+</script>
+</body>
+</html>

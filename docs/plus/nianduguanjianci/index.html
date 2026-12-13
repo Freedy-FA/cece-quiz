@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>if((localStorage.getItem("cece_plus_code")||"")!=="cece599"){location.replace("../");}</script>
+<title>完整版 · 🗓️ 2026年度关键词 · 测测你的年度关键词</title>
+<meta name="description" content="24道题，测出你的2026年度关键词：翻篇、回血、蓄力、破圈、松弛、热烈。仅供娱乐。">
+<style>
+:root{--gold:#d4a24e;--gold-d:#a97c2e;--ink:#221a12;--card:rgba(255,251,240,.96);--bg:#1c1410}
+*{box-sizing:border-box}
+body{margin:0;font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;background:var(--bg);color:var(--ink)}
+.wrap{max-width:640px;margin:0 auto;padding:18px 16px 60px}
+.eyebrow{letter-spacing:.25em;font-size:12px;color:var(--gold);text-align:center;margin:26px 0 6px}
+h1{text-align:center;font-size:30px;line-height:1.25;margin:6px 0;color:#fff7ed}
+h1 .vs{color:var(--gold)}
+.subtitle{text-align:center;color:#d6d3d1;font-size:14.5px;line-height:1.7;margin:8px 4px 0}
+.tags{display:flex;gap:8px;justify-content:center;margin:16px 0 4px;flex-wrap:wrap}
+.tag{padding:6px 14px;border-radius:999px;font-size:13px;font-weight:700;background:rgba(212,162,78,.16);color:#f3d9a4;border:1px solid rgba(212,162,78,.45)}
+.tally{display:flex;gap:10px;margin:18px 0 6px;flex-wrap:wrap}
+.tally .box{flex:1 1 30%;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);border-radius:12px;padding:10px 12px;color:#e7e5e4;font-size:13px;line-height:1.8;text-align:center}
+.tally b{color:#fff}
+.tally .n{color:#f3d9a4;font-size:18px}
+.progress{height:8px;background:rgba(255,255,255,.12);border-radius:99px;overflow:hidden;margin:14px 0 18px}
+.progress i{display:block;height:100%;background:linear-gradient(90deg,#f3d9a4,var(--gold));width:0;transition:width .3s}
+.card{background:var(--card);border-radius:18px;padding:22px 20px;box-shadow:0 12px 40px rgba(0,0,0,.35)}
+.qno{font-size:12.5px;letter-spacing:.15em;color:#a16207;font-weight:700}
+.qstem{font-size:19px;line-height:1.6;font-weight:700;margin:10px 0 16px}
+.opt{display:block;width:100%;text-align:left;background:#fff;border:2px solid #e7e5e4;border-radius:14px;padding:13px 15px;font-size:15.5px;line-height:1.55;margin-bottom:10px;cursor:pointer;color:var(--ink)}
+.opt:hover{border-color:var(--gold)}
+.opt.sel{border-color:var(--gold);background:#fdf6e3}
+.opt .k{display:inline-block;min-width:22px;font-weight:800}
+.nav{display:flex;justify-content:space-between;margin-top:6px}
+.btn{border:0;border-radius:999px;padding:11px 22px;font-size:15px;font-weight:700;cursor:pointer}
+.btn.ghost{background:transparent;color:#d6d3d1;border:1px solid rgba(255,255,255,.3)}
+.btn.go{background:linear-gradient(90deg,#e8b96a,var(--gold-d));color:#fff}
+.result h2{font-size:26px;margin:4px 0 2px}
+.result .tagline{font-size:16px;color:#9a3412;font-weight:700;margin:6px 0 12px}
+.result p{font-size:15.5px;line-height:1.85;margin:10px 0}
+.result h3{font-size:16px;margin:18px 0 4px}
+.result .pill{display:inline-block;background:#fef3c7;border-radius:999px;padding:4px 12px;font-size:13px;font-weight:700;margin:8px 0 2px}
+.others{margin-top:22px;border-top:1px dashed #d6d3d1;padding-top:14px}
+.others .o{font-size:14.5px;line-height:1.7;margin:8px 0;color:#44403c}
+.others .o b{color:var(--ink)}
+.foot{text-align:center;color:#a8a29e;font-size:12.5px;line-height:1.7;margin-top:26px}
+.hidden{display:none!important}
+</style>
+</head>
+<body>
+<a href="../" style="position:fixed;top:10px;right:10px;z-index:60;background:rgba(16,21,26,.8);color:#fff;font-size:12.5px;font-weight:700;padding:7px 13px;border-radius:999px;text-decoration:none;border:1px solid rgba(255,255,255,.25)">✨ 完整版 · 返回合集</a>
+<div class="wrap">
+  <p class="eyebrow">2026 IN ONE WORD</p>
+  <h1>🗓️ 2026年度关键词</h1>
+  <p class="subtitle">24 道题，测出你的 2026 年度关键词：翻篇、回血、蓄力、破圈、松弛、热烈。<br>每题选一个最像今年的你的选项，得票最高的那个词，就是你的 2026。</p>
+  <div class="tags"><span class="tag">🔄 翻篇</span><span class="tag">🌱 回血</span><span class="tag">🔋 蓄力</span><span class="tag">🚀 破圈</span><span class="tag">🍃 松弛</span><span class="tag">🔥 热烈</span></div>
+  <div class="tally" id="tally"></div>
+  <div class="progress"><i id="prog"></i></div>
+  <div class="card" id="qcard"></div>
+  <div class="card result hidden" id="rcard"></div>
+  <p class="foot">测测就知道 · 仅供娱乐，不构成心理评估<br>完整版 24 题 · 6 个年度关键词 · 每档详细解读 + 2027 使用说明</p>
+</div>
+<script>
+var QUESTIONS = [{"n": 1, "stem": "2026年的第一天，你给这一年定的基调是？", "options": [{"letter": "A", "label": "今年必须支棱起来", "kw": "热烈"}, {"letter": "B", "label": "先把去年欠的觉睡回来", "kw": "回血"}, {"letter": "C", "label": "悄悄攒个大招", "kw": "蓄力"}, {"letter": "D", "label": "换个活法试试", "kw": "破圈"}]}, {"n": 2, "stem": "年初立的flag，现在回头看：", "options": [{"letter": "A", "label": "完成大半，还挺骄傲", "kw": "热烈"}, {"letter": "B", "label": "早就忘了，无所谓", "kw": "松弛"}, {"letter": "C", "label": "完成了一小半，慢慢来", "kw": "蓄力"}, {"letter": "D", "label": "年中就推翻了，换了新目标", "kw": "翻篇"}]}, {"n": 3, "stem": "今年你清理过让你内耗的关系吗？", "options": [{"letter": "A", "label": "清了，清净多了", "kw": "翻篇"}, {"letter": "B", "label": "想清，没舍得下手", "kw": "回血"}, {"letter": "C", "label": "没遇到这种人", "kw": "松弛"}, {"letter": "D", "label": "反而主动认识了很多新人", "kw": "破圈"}]}, {"n": 4, "stem": "今年最常见的深夜状态是：", "options": [{"letter": "A", "label": "复盘今天、规划明天", "kw": "蓄力"}, {"letter": "B", "label": "刷手机刷到困", "kw": "松弛"}, {"letter": "C", "label": "想起一些事，翻来覆去睡不着", "kw": "翻篇"}, {"letter": "D", "label": "累到沾枕头就着", "kw": "回血"}]}, {"n": 5, "stem": "今年你为什么事拼过最狠？", "options": [{"letter": "A", "label": "工作/学业的一次冲刺", "kw": "热烈"}, {"letter": "B", "label": "一段想留住的关系", "kw": "回血"}, {"letter": "C", "label": "一个憋着没说的目标", "kw": "蓄力"}, {"letter": "D", "label": "一次说走就走的改变", "kw": "破圈"}]}, {"n": 6, "stem": "今年最大的开销花在了哪？", "options": [{"letter": "A", "label": "让自己开心的东西上", "kw": "松弛"}, {"letter": "B", "label": "学习/提升自己", "kw": "蓄力"}, {"letter": "C", "label": "一次旅行或新体验", "kw": "破圈"}, {"letter": "D", "label": "还债/补之前的窟窿", "kw": "翻篇"}]}, {"n": 7, "stem": "今年你哭得最厉害的一次，是因为：", "options": [{"letter": "A", "label": "委屈，觉得撑不住了", "kw": "回血"}, {"letter": "B", "label": "一段关系的结束", "kw": "翻篇"}, {"letter": "C", "label": "努力终于有了结果，喜极而泣", "kw": "热烈"}, {"letter": "D", "label": "其实没怎么哭过", "kw": "松弛"}]}, {"n": 8, "stem": "今年你的社交状态更像：", "options": [{"letter": "A", "label": "断舍离，只留舒服的人", "kw": "翻篇"}, {"letter": "B", "label": "认识了几个新圈子的人", "kw": "破圈"}, {"letter": "C", "label": "深耕老朋友，没怎么扩列", "kw": "蓄力"}, {"letter": "D", "label": "谁约都去，场场不落", "kw": "热烈"}]}, {"n": 9, "stem": "今年身体给你发过什么信号？", "options": [{"letter": "A", "label": "明显的累，靠休息缓过来了", "kw": "回血"}, {"letter": "B", "label": "开始注意养生/运动了", "kw": "蓄力"}, {"letter": "C", "label": "没啥感觉，状态在线", "kw": "松弛"}, {"letter": "D", "label": "忙到根本没空管它", "kw": "热烈"}]}, {"n": 10, "stem": "今年你学会的新东西是：", "options": [{"letter": "A", "label": "一项技能/手艺", "kw": "破圈"}, {"letter": "B", "label": "一种和自己和解的方式", "kw": "翻篇"}, {"letter": "C", "label": "存钱/记账的习惯", "kw": "蓄力"}, {"letter": "D", "label": "没学啥，但学会了休息", "kw": "松弛"}]}, {"n": 11, "stem": "今年最想删掉的一段记忆是：", "options": [{"letter": "A", "label": "一次丢脸的瞬间", "kw": "翻篇"}, {"letter": "B", "label": "一段低谷期", "kw": "回血"}, {"letter": "C", "label": "没有，都挺好", "kw": "松弛"}, {"letter": "D", "label": "一次错过的机会", "kw": "蓄力"}]}, {"n": 12, "stem": "今年你的手机相册里最多的是：", "options": [{"letter": "A", "label": "风景和好吃的", "kw": "松弛"}, {"letter": "B", "label": "工作/学习截图", "kw": "蓄力"}, {"letter": "C", "label": "和喜欢的人的合照", "kw": "热烈"}, {"letter": "D", "label": "一些新尝试的记录", "kw": "破圈"}]}, {"n": 13, "stem": "今年你对钱的态度变了吗？", "options": [{"letter": "A", "label": "更敢花了，开心重要", "kw": "松弛"}, {"letter": "B", "label": "更能存了，心里有底", "kw": "蓄力"}, {"letter": "C", "label": "为值得的事花过大钱", "kw": "热烈"}, {"letter": "D", "label": "把之前的账都理清了", "kw": "翻篇"}]}, {"n": 14, "stem": "今年有没有一个瞬间觉得「值了」？", "options": [{"letter": "A", "label": "有，努力被看见的那一刻", "kw": "热烈"}, {"letter": "B", "label": "有，低谷之后重新笑出来的那天", "kw": "回血"}, {"letter": "C", "label": "有，尝试了不敢试的事之后", "kw": "破圈"}, {"letter": "D", "label": "平平淡淡，没啥大起伏", "kw": "松弛"}]}, {"n": 15, "stem": "今年你和家人的关系：", "options": [{"letter": "A", "label": "更亲近了", "kw": "热烈"}, {"letter": "B", "label": "有过摩擦，慢慢和解", "kw": "翻篇"}, {"letter": "C", "label": "各忙各的，偶尔联系", "kw": "蓄力"}, {"letter": "D", "label": "平平常常", "kw": "松弛"}]}, {"n": 16, "stem": "今年你的情绪低谷一般怎么熬？", "options": [{"letter": "A", "label": "睡一觉，吃顿好的", "kw": "回血"}, {"letter": "B", "label": "找人聊聊", "kw": "热烈"}, {"letter": "C", "label": "自己待着，慢慢消化", "kw": "蓄力"}, {"letter": "D", "label": "换个环境，出门走走", "kw": "破圈"}]}, {"n": 17, "stem": "今年做过最「出格」的一件事是：", "options": [{"letter": "A", "label": "拒绝了一个不想接的活/人", "kw": "翻篇"}, {"letter": "B", "label": "报了个完全陌生的课/活动", "kw": "破圈"}, {"letter": "C", "label": "给自己放了个长假", "kw": "松弛"}, {"letter": "D", "label": "熬夜赶完了一个大项目", "kw": "热烈"}]}, {"n": 18, "stem": "今年你存下钱了吗？", "options": [{"letter": "A", "label": "存了，是这几年最多的一次", "kw": "蓄力"}, {"letter": "B", "label": "存了一点", "kw": "回血"}, {"letter": "C", "label": "月光，但过得开心", "kw": "松弛"}, {"letter": "D", "label": "先还清了之前的欠款", "kw": "翻篇"}]}, {"n": 19, "stem": "今年你最感谢的人是：", "options": [{"letter": "A", "label": "一直陪着我的人", "kw": "热烈"}, {"letter": "B", "label": "拉过我一把的人", "kw": "回血"}, {"letter": "C", "label": "给我机会的人", "kw": "破圈"}, {"letter": "D", "label": "我自己", "kw": "蓄力"}]}, {"n": 20, "stem": "今年你的作息变成什么样了？", "options": [{"letter": "A", "label": "越来越养生", "kw": "回血"}, {"letter": "B", "label": "昼夜颠倒，习惯了", "kw": "热烈"}, {"letter": "C", "label": "随缘，困了就睡", "kw": "松弛"}, {"letter": "D", "label": "规律得像个闹钟", "kw": "蓄力"}]}, {"n": 21, "stem": "今年有没有放下一件执念很久的事？", "options": [{"letter": "A", "label": "放下了，整个人都轻了", "kw": "翻篇"}, {"letter": "B", "label": "放下一半", "kw": "回血"}, {"letter": "C", "label": "还在等它有个结果", "kw": "蓄力"}, {"letter": "D", "label": "我没什么执念", "kw": "松弛"}]}, {"n": 22, "stem": "今年你换过/想换什么？", "options": [{"letter": "A", "label": "换了发型/风格", "kw": "破圈"}, {"letter": "B", "label": "换了工作/方向", "kw": "翻篇"}, {"letter": "C", "label": "换了城市/住处", "kw": "热烈"}, {"letter": "D", "label": "啥也没换，稳扎稳打", "kw": "蓄力"}]}, {"n": 23, "stem": "如果给今年的朋友圈年终总结选个封面，你会选：", "options": [{"letter": "A", "label": "一张大笑的照片", "kw": "热烈"}, {"letter": "B", "label": "一张日出/新生的图", "kw": "回血"}, {"letter": "C", "label": "一张安静的风景", "kw": "松弛"}, {"letter": "D", "label": "一张「未完待续」的图", "kw": "蓄力"}]}, {"n": 24, "stem": "站在年底，你对2027最想说的是：", "options": [{"letter": "A", "label": "等我，大的要来了", "kw": "蓄力"}, {"letter": "B", "label": "慢一点，也没关系", "kw": "松弛"}, {"letter": "C", "label": "旧账清完，轻装上阵", "kw": "翻篇"}, {"letter": "D", "label": "继续热烈地过", "kw": "热烈"}]}];
+var LABELS = {"fanpian": {"name": "翻篇", "emoji": "🔄", "tagline": "旧账清完，轻装上阵。", "detail": "这一年你在学着告别：结束内耗的关系、理清旧账、放下执念很久的事。清掉的东西比得到的东西更多，但整个人反而轻了。你的 2026 不是失去的一年，是腾地方的一年——把位置空出来，2027 才有地方放新故事。", "guide": "2027 使用说明：别急着把空出来的位置马上填满，先享受一下轻的感觉；新的关系、新的方向，慢慢挑，翻篇的人最忌讳刚出一个坑又跳进下一个；年底写一句想对 2026 说的话，算是正式合上这一页。", "best": "最配：蓄力——一个刚清完场子，一个正在悄悄攒招，2027 一起兑现。"}, "huixue": {"name": "回血", "emoji": "🌱", "tagline": "从谷底慢慢爬回来的人，今年最了不起。", "detail": "今年先受了伤再慢慢恢复：累过、哭过、靠休息和一顿好吃的把自己捞回来。外人可能只看到你这一年没什么大动作，但只有你自己知道，从低谷里爬回来本身就是今年最大的成就。恢复型选手，血条正在回满。", "guide": "2027 使用说明：先把自己养好再谈冲刺，别刚回满血就接高难度副本；累了就睡、饿了就吃，这不是摆烂，是回血期的正确姿势；允许自己慢一点，慢一点也没关系。", "best": "最配：松弛——一个负责慢慢回血，一个负责不较劲，2027 先稳住再说。"}, "xuli": {"name": "蓄力", "emoji": "🔋", "tagline": "表面平静，底下一直在攒。", "detail": "这一年你看起来没什么动静，其实底下一直在攒：存钱、学技能、等一个机会。别人以为你原地踏步，只有你知道自己在往哪个方向使劲。潜伏型选手，2026 是蓄力年，2027 是兑现年。", "guide": "2027 使用说明：攒够了就该出手了，别让蓄力变成无限期拖延；挑一个最想兑现的目标，先干起来再说；记得给自己留一点松弛，别把弦绷得太紧。", "best": "最配：翻篇——一个攒好了力气，一个清干净了场地，2027 一起开新局。"}, "poquan": {"name": "破圈", "emoji": "🚀", "tagline": "今年关键词是「第一次」。", "detail": "新圈子、新尝试、新活法——这一年你说了很多次「第一次」：第一次报陌生的课、第一次认识新圈子的人、第一次换个活法试试。你的 2026 是往外走的一年，世界比你想象的大得多。开拓型选手，圈子越破越大。", "guide": "2027 使用说明：别贪多，选一条最对味的路扎下去；新鲜感会过去，留下来的是真喜欢的东西；破圈不是为了显得厉害，是为了找到更对的自己。", "best": "最配：热烈——一个负责往外冲，一个负责全力以赴，2027 一起把声势搞大一点。"}, "songchi": {"name": "松弛", "emoji": "🍃", "tagline": "今年学会了不较劲。", "detail": "flag 忘了就忘了，开心最重要——这一年你学会了不较劲：没完成的计划不追着自己骂，没挤上的车就下一班。松弛不是躺平，是终于分清了什么值得较劲、什么可以放过。自洽型选手，2026 过得最舒服的可能就是你。", "guide": "2027 使用说明：松弛很好，但留一点目标感，别滑进彻底躺平；开心是最重要的没错，但偶尔也给未来的自己留一手；不较劲的人最有后劲。", "best": "最配：回血——一个负责不较劲，一个负责慢慢养，2027 舒舒服服地往前走。"}, "relie": {"name": "热烈", "emoji": "🔥", "tagline": "全力以赴的一年。", "detail": "拼过、爱过、场场不落——这一年你没有留力：工作学业冲刺过、为值得的人和事花过大钱、谁约都去。你的 2026 是燃烧的一年，热烈到有点烫手。燃烧型选手，这一年你对得起自己。", "guide": "2027 使用说明：注意身体信号，别燃尽了；热烈很好，但记得给自己留一点冷却时间；明年继续热烈地过，但学会在热烈里留一个出口。", "best": "最配：破圈——一个负责烧得旺，一个负责冲得远，2027 继续热烈地过。"}};
+var KEYWORDS = ["翻篇", "回血", "蓄力", "破圈", "松弛", "热烈"];
+var EMOJI = {"翻篇": "🔄", "回血": "🌱", "蓄力": "🔋", "破圈": "🚀", "松弛": "🍃", "热烈": "🔥"};
+var KEY2KEY = {"翻篇": "fanpian", "回血": "huixue", "蓄力": "xuli", "破圈": "poquan", "松弛": "songchi", "热烈": "relie"};
+var answers = {}; // qn -> keyword
+var idx = 0;
+function $ (id){ return document.getElementById(id); }
+function tally(){
+  var c = {}, first = {};
+  KEYWORDS.forEach(function(k){ c[k] = 0; });
+  Object.keys(answers).sort(function(a,b){ return a-b; }).forEach(function(n){
+    var k = answers[n]; c[k]++;
+    if (first[k] === undefined) first[k] = +n;
+  });
+  var html = "";
+  KEYWORDS.forEach(function(k){
+    html += '<div class="box">' + EMOJI[k] + ' ' + k + '<br><b><span class="n">' + c[k] + '</span> 票</b></div>';
+  });
+  $("tally").innerHTML = html;
+  $("prog").style.width = Math.round(Object.keys(answers).length/24*100) + "%";
+  return {counts: c, first: first};
+}
+function render(){
+  var q = QUESTIONS[idx];
+  var html = '<div class="qno">Q' + q.n + ' / 24</div>'
+    + '<div class="qstem">' + q.stem + '</div>';
+  q.options.forEach(function(o){
+    var sel = answers[q.n] === o.kw ? " sel" : "";
+    html += '<button class="opt' + sel + '" onclick="choose(' + q.n + ',&#39;' + o.kw + '&#39;)">'
+      + '<span class="k">' + o.letter + '.</span> ' + o.label + '</button>';
+  });
+  html += '<div class="nav">'
+    + (idx > 0 ? '<button class="btn ghost" onclick="idx--;render()">← 上一题</button>' : '<span></span>')
+    + (answers[q.n] ? '<button class="btn go" onclick="next()">下一题 →</button>' : '')
+    + '</div>';
+  $("qcard").innerHTML = html;
+  tally();
+}
+function choose(n, kw){ answers[n] = kw; render();
+  if (idx < QUESTIONS.length - 1){ idx++; render(); } else { finish(); } }
+function next(){ if (idx < QUESTIONS.length - 1){ idx++; render(); } else { finish(); } }
+function finish(){
+  var t = tally(), best = null, bestN = -1, bestFirst = 1e9;
+  KEYWORDS.forEach(function(k){
+    if (t.counts[k] > bestN || (t.counts[k] === bestN && t.first[k] < bestFirst)) {
+      best = k; bestN = t.counts[k]; bestFirst = t.first[k];
+    }
+  });
+  var L = LABELS[KEY2KEY[best]];
+  var others = KEYWORDS.filter(function(k){ return k !== best; })
+    .map(function(k){ var o = LABELS[KEY2KEY[k]];
+      return '<div class="o">' + o.emoji + ' <b>《' + o.name + '》</b>：' + o.tagline + '（' + t.counts[k] + ' 票）</div>'; }).join("");
+  $("rcard").innerHTML =
+    '<div class="qno">你的 2026 年度关键词</div>'
+    + '<h2>' + L.emoji + ' 《' + L.name + '》 · ' + bestN + ' 票</h2>'
+    + '<div class="tagline">' + L.tagline + '</div>'
+    + '<h3>详细解读</h3><p>' + L.detail + '</p>'
+    + '<h3>2027 使用说明</h3><p>' + L.guide + '</p>'
+    + '<h3>最配的关键词</h3><p>' + L.best + '</p>'
+    + '<div class="others"><h3>其他五个关键词</h3>' + others + '</div>'
+    + '<div class="nav" style="margin-top:18px"><button class="btn go" onclick="restart()">重新测一次</button></div>';
+  $("qcard").classList.add("hidden");
+  $("rcard").classList.remove("hidden");
+  window.scrollTo({top: 0, behavior: "smooth"});
+}
+function restart(){ answers={}; idx=0;
+  $("rcard").classList.add("hidden"); $("qcard").classList.remove("hidden"); render(); }
+render();
+</script>
+</body>
+</html>
